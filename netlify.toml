@@ -1,6 +1,6 @@
 [build]
-command = "pnpm build:netlify"
-publish = ".netlify"
-edge_functions = ".netlify/functions"
-[functions]
-  directory = ".netlify/functions"
+  command = "pnpm build:netlify"
+  publish = ".netlify"
+
+[[plugins]]
+  package = "@netlify/plugin-pnpm-preinstaller"
